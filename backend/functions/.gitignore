@@ -1,0 +1,9 @@
+node_modules/
+lib/
+.env
+*.log
+.DS_Store
+firebase-export-*/
+firestore-debug.log
+firebase-debug.log
+.tsbuildinfo
